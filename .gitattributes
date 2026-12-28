@@ -1,3 +1,6 @@
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.cbm filter=lfs diff=lfs merge=lfs -text
+*.pkl filter=lfs diff=lfs merge=lfs -text
 fraudTrain.csv filter=lfs diff=lfs merge=lfs -text
 fraudTest.csv filter=lfs diff=lfs merge=lfs -text
 fraud_catboost.cbm filter=lfs diff=lfs merge=lfs -text
